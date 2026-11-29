@@ -134,6 +134,13 @@ def scan_sources(tg: Telegram, state: dict, chat_id):
             queued = {c["key"] for c in new_cards}
             fresh = [c for c in cards if c["key"] not in seen and c["key"] not in queued]
             log(f"{src['name']}: {len(cards)} cards, {len(fresh)} new")
+            if os.environ.get("DEBUG_SOURCE") and os.environ["DEBUG_SOURCE"] in src["url"]:
+                html = scrape.fetch(src["url"])
+                for c in cards[:4]:
+                    log("   card:", c["url"], "|", c["text"][:150])
+                import re as _re
+                hrefs = sorted(set(_re.findall(r'href="([^"]+)"', html)))
+                log("   hrefs sample:", [h for h in hrefs if "asp" in h][:60])
             new_cards += fresh
         except Exception as e:
             h["fails"] = h.get("fails", 0) + 1

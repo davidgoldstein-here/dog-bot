@@ -135,6 +135,7 @@ def scan_sources(tg: Telegram, state: dict, chat_id):
             queued = {c["key"] for c in new_cards}
             fresh = [c for c in cards if c["key"] not in seen and c["key"] not in queued]
             log(f"{src['name']}: {len(cards)} cards, {len(fresh)} new")
+            new_cards += fresh
         except Exception as e:
             h["fails"] = h.get("fails", 0) + 1
             log(f"{src['name']}: FAILED ({h['fails']}x): {e}")

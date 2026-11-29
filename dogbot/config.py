@@ -27,24 +27,28 @@ SOURCES = [
         "url": "https://www.yad2.co.il/pets/sale?species=1",
         "link": r"/pets/item/([a-z0-9]+)",
         "base": "https://www.yad2.co.il",
+        "context": "Yad2 dogs-for-sale section: every item is a dog offered for sale.",
     },
     {
         "name": "Yad2 (למסירה)",
         "url": "https://www.yad2.co.il/pets/adoption?species=1",
         "link": r"/pets/item/([a-z0-9]+)",
         "base": "https://www.yad2.co.il",
+        "context": "Yad2 dogs-given-away section: every item is a dog given away for free.",
     },
     {
         "name": "Yad4 (אימוץ)",
         "url": "https://www.yad4.co.il/search?type=%D7%9B%D7%9C%D7%91",
         "link": r"/animal/([0-9a-f]{24})",
         "base": "https://www.yad4.co.il",
+        "context": "Yad4 rescue adoption site: every item is a dog up for adoption (small adoption fee, price unknown).",
     },
     {
         "name": "Agora (אימוץ כלבים)",
         "url": "https://www.agora.co.il/toGet.asp?searchType=subCategory&dealType=1&iseek=80009",
         "link": r"/cache/\d{4}-\d{2}/(\d+)_o\.asp",
         "base": "https://www.agora.co.il",
+        "context": "Agora free-giveaway dog section: every item is a dog given away for free. Titles are short; the word after the breed is the city, then the post age.",
     },
 ]
 

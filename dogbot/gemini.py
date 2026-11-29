@@ -41,22 +41,34 @@ def _call(parts: list) -> dict:
                                   json=dict(body, generationConfig=cfg), timeout=150)
             except requests.exceptions.Timeout:
                 last_err = f"{model}: timeout"
+                print("GEMINI", last_err, flush=True)
                 break  # try next model
             if r.status_code == 400 and "thinking" in r.text.lower() and "thinkingConfig" in cfg:
                 cfg = body["generationConfig"]  # model doesn't accept this setting
                 continue
             if r.status_code == 404:
                 last_err = f"{model}: not found"
+                print("GEMINI", last_err, flush=True)
                 break
             if r.status_code in (429, 500, 503):
                 last_err = f"{model}: {r.status_code} {r.text[:200]}"
+                print("GEMINI", last_err, flush=True)
                 time.sleep(15 * (attempt + 1))
                 continue
             if r.status_code != 200:
                 last_err = f"{model}: {r.status_code} {r.text[:300]}"
+                print("GEMINI", last_err, flush=True)
                 break
             text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
             return json.loads(text)
+    try:
+        lr = requests.get("https://generativelanguage.googleapis.com/v1beta/models",
+                          params={"key": key, "pageSize": 200}, timeout=30)
+        names = [m["name"] for m in lr.json().get("models", [])
+                 if "generateContent" in m.get("supportedGenerationMethods", [])]
+        print("GEMINI available models:", names if names else lr.text[:300], flush=True)
+    except Exception as e:
+        print("GEMINI list failed:", e, flush=True)
     raise RuntimeError(f"Gemini failed: {last_err}")
 
 

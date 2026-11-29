@@ -1,4 +1,25 @@
 {
  "seen": [],
- "history": []
+ "history": [],
+ "tg_offset": 36343110,
+ "chat_id": 255598058,
+ "health": {
+  "Yad2 (מכירה)": {
+   "fails": 1
+  },
+  "Yad2 (למסירה)": {
+   "fails": 1
+  },
+  "Yad4 (אימוץ)": {
+   "fails": 0,
+   "last_count": 24,
+   "warned": false
+  },
+  "Agora (אימוץ כלבים)": {
+   "fails": 0,
+   "last_count": 20,
+   "warned": false
+  }
+ },
+ "last_run": 1795962113
 }

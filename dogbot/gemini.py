@@ -25,6 +25,18 @@ FIELDS = f"""For each post return an object with:
 """
 
 
+def _parse_json(text: str):
+    text = text.strip()
+    if text.startswith("```"):
+        text = text.split("\n", 1)[1].rsplit("```", 1)[0]
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        start = min([i for i in (text.find("{"), text.find("[")) if i >= 0], default=0)
+        end = max(text.rfind("}"), text.rfind("]")) + 1
+        return json.loads(text[start:end])
+
+
 def _call(parts: list) -> dict:
     key = os.environ["GEMINI_API_KEY"]
     body = {
@@ -44,23 +56,30 @@ def _call(parts: list) -> dict:
                 print("GEMINI", last_err, flush=True)
                 break  # try next model
             if r.status_code == 400 and "thinking" in r.text.lower() and "thinkingConfig" in cfg:
-                cfg = body["generationConfig"]  # model doesn't accept this setting
+                cfg = {k: v for k, v in cfg.items() if k != "thinkingConfig"}
+                continue
+            if r.status_code == 400 and ("mime" in r.text.lower() or "json" in r.text.lower()) \
+                    and "responseMimeType" in cfg:
+                cfg = {k: v for k, v in cfg.items() if k != "responseMimeType"}
                 continue
             if r.status_code == 404:
-                last_err = f"{model}: not found"
+                last_err = f"{model}: not found {r.text[:150]}"
                 print("GEMINI", last_err, flush=True)
                 break
             if r.status_code in (429, 500, 503):
                 last_err = f"{model}: {r.status_code} {r.text[:200]}"
                 print("GEMINI", last_err, flush=True)
-                time.sleep(15 * (attempt + 1))
+                if attempt >= 1:
+                    break  # overloaded / rate limited: move to the next model
+                time.sleep(10)
                 continue
             if r.status_code != 200:
                 last_err = f"{model}: {r.status_code} {r.text[:300]}"
                 print("GEMINI", last_err, flush=True)
                 break
-            text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
-            return json.loads(text)
+            parts = r.json()["candidates"][0]["content"]["parts"]
+            text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
+            return _parse_json(text)
     try:
         lr = requests.get("https://generativelanguage.googleapis.com/v1beta/models",
                           params={"key": key, "pageSize": 200}, timeout=30)

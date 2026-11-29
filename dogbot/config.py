@@ -52,7 +52,7 @@ SOURCES = [
 SOURCE_FAIL_ALERT_AFTER = 12
 
 # Gemini models to try, in order (first one that exists wins).
-GEMINI_MODELS = ["gemini-2.5-flash", "gemini-flash-latest", "gemini-2.5-flash-lite"]
+GEMINI_MODELS = ["gemini-flash-lite-latest", "gemini-3-flash-preview", "gemini-flash-latest", "gemma-4-31b-it"]
 GEMINI_BATCH_SIZE = 12
 
 USER_AGENT = (

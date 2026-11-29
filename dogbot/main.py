@@ -101,6 +101,7 @@ def handle_message(tg: Telegram, state: dict, msg: dict):
 
 def process_updates(tg: Telegram, state: dict):
     ups = tg.updates(state.get("tg_offset"))
+    log(f"telegram: {len(ups)} new messages from chats {[u.get('message',{}).get('chat',{}).get('id') for u in ups]}")
     for u in ups:
         state["tg_offset"] = u["update_id"] + 1
         msg = u.get("message")

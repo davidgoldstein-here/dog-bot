@@ -55,7 +55,7 @@ def _call(parts: list) -> dict:
                 last_err = f"{model}: timeout"
                 print("GEMINI", last_err, flush=True)
                 break  # try next model
-            if r.status_code == 400 and "thinking" in r.text.lower() and "thinkingConfig" in cfg:
+            if r.status_code == 400 and "thinkingConfig" in cfg:
                 cfg = {k: v for k, v in cfg.items() if k != "thinkingConfig"}
                 continue
             if r.status_code == 400 and ("mime" in r.text.lower() or "json" in r.text.lower()) \

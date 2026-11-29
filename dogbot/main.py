@@ -157,6 +157,8 @@ def scan_sources(tg: Telegram, state: dict, chat_id):
             state["seen"].append(card["key"])
             seen.add(card["key"])
             v = rules.evaluate(info)
+            log(f"  {v.status}: {info.get('breed_text')} | age {info.get('age_min_months')}-{info.get('age_max_months')}m"
+                f" | ₪{info.get('price_ils')} | {v.reason}")
             if v.status == "skip":
                 continue
             fp = dedup.fingerprint(card["text"], card["image"], v.breeds, info.get("breed_text") or "")

@@ -34,16 +34,27 @@ def _call(parts: list) -> dict:
     models = [os.environ["GEMINI_MODEL"]] if os.environ.get("GEMINI_MODEL") else GEMINI_MODELS
     last_err = None
     for model in models:
-        for attempt in range(4):
-            r = requests.post(API.format(model=model), params={"key": key}, json=body, timeout=90)
+        cfg = dict(body["generationConfig"], thinkingConfig={"thinkingBudget": 0})
+        for attempt in range(3):
+            try:
+                r = requests.post(API.format(model=model), params={"key": key},
+                                  json=dict(body, generationConfig=cfg), timeout=150)
+            except requests.exceptions.Timeout:
+                last_err = f"{model}: timeout"
+                break  # try next model
+            if r.status_code == 400 and "thinking" in r.text.lower() and "thinkingConfig" in cfg:
+                cfg = body["generationConfig"]  # model doesn't accept this setting
+                continue
             if r.status_code == 404:
                 last_err = f"{model}: not found"
-                break  # try next model
+                break
             if r.status_code in (429, 500, 503):
-                last_err = f"{model}: {r.status_code}"
+                last_err = f"{model}: {r.status_code} {r.text[:200]}"
                 time.sleep(15 * (attempt + 1))
                 continue
-            r.raise_for_status()
+            if r.status_code != 200:
+                last_err = f"{model}: {r.status_code} {r.text[:300]}"
+                break
             text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
             return json.loads(text)
     raise RuntimeError(f"Gemini failed: {last_err}")

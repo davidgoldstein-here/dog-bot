@@ -52,8 +52,8 @@ SOURCES = [
 SOURCE_FAIL_ALERT_AFTER = 12
 
 # Gemini models to try, in order (first one that exists wins).
-GEMINI_MODELS = ["gemini-flash-latest", "gemini-2.5-flash", "gemini-2.0-flash"]
-GEMINI_BATCH_SIZE = 25
+GEMINI_MODELS = ["gemini-2.5-flash", "gemini-flash-latest", "gemini-2.5-flash-lite"]
+GEMINI_BATCH_SIZE = 12
 
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "

@@ -117,7 +117,9 @@
   "https://www.yad4.co.il|661e571f1d708324293f41e0",
   "https://www.yad4.co.il|69dbeab12ba232cf84f1a8de",
   "https://www.yad4.co.il|6aeafc4437f83a8b099b91af",
-  "https://www.yad4.co.il|6aeafccf37f83a8b099b97d5"
+  "https://www.yad4.co.il|6aeafccf37f83a8b099b97d5",
+  "https://www.yad4.co.il|6b11a8d96f54c11f7b27a94d",
+  "https://www.yad4.co.il|6b11a8146f54c11f7b279ec1"
  ],
  "history": [
   {
@@ -165,11 +167,11 @@
  "chat_id": 255598058,
  "health": {
   "Yad2 (מכירה)": {
-   "fails": 14,
+   "fails": 15,
    "warned": true
   },
   "Yad2 (למסירה)": {
-   "fails": 14,
+   "fails": 15,
    "warned": true
   },
   "Yad4 (אימוץ)": {
@@ -183,5 +185,5 @@
    "warned": false
   }
  },
- "last_run": 1796228985
+ "last_run": 1796322219
 }

@@ -190,11 +190,11 @@
  "chat_id": 255598058,
  "health": {
   "Yad2 (מכירה)": {
-   "fails": 16,
+   "fails": 17,
    "warned": true
   },
   "Yad2 (למסירה)": {
-   "fails": 16,
+   "fails": 17,
    "warned": true
   },
   "Yad4 (אימוץ)": {
@@ -208,5 +208,5 @@
    "warned": false
   }
  },
- "last_run": 1796377575
+ "last_run": 1796408998
 }

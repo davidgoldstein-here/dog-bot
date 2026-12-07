@@ -184,7 +184,23 @@
   "https://www.yad4.co.il|6ad4bbe137f83a8b09b0f5cd",
   "https://www.yad4.co.il|66fbf26add8d3a349c7cc393",
   "https://www.yad4.co.il|6a4e4b8d073cd4392a7214df",
-  "https://www.yad4.co.il|6aac78d137f83a8b09041aa0"
+  "https://www.yad4.co.il|6aac78d137f83a8b09041aa0",
+  "https://www.yad4.co.il|68c2d164bb480bbe3acd5dd5",
+  "https://www.yad4.co.il|68ca7661bb480bbe3a149a5a",
+  "https://www.yad4.co.il|68f5f4d80f8e83305e1df987",
+  "https://www.yad4.co.il|69170a4acde551c53bbbca41",
+  "https://www.yad4.co.il|692852a9cde551c53b5101b8",
+  "https://www.yad4.co.il|694bf0729473ec74a87d846c",
+  "https://www.yad4.co.il|69709df89473ec74a8c39470",
+  "https://www.yad4.co.il|6989d7a2a9ac011580e6935d",
+  "https://www.yad4.co.il|6995ab93a9ac0115804ee231",
+  "https://www.yad4.co.il|699da94da9ac0115809bc232",
+  "https://www.yad4.co.il|69db8d202ba232cf84edc94b",
+  "https://www.yad4.co.il|69ef2ac33930e66bea9034b0",
+  "https://www.yad4.co.il|69f9d2933930e66beaf2a876",
+  "https://www.yad4.co.il|6a1c2e4be6aa9013bc284ffe",
+  "https://www.yad4.co.il|6a1fe83de6aa9013bc4659f3",
+  "https://www.yad4.co.il|6a33e8a1073cd4392a7f774c"
  ],
  "history": [
   {
@@ -226,17 +242,59 @@
     "cocker_spaniel"
    ],
    "label": "רועה גרמני, מעורב, ספנייאל"
+  },
+  {
+   "t": 1796645772,
+   "ph": [],
+   "img": [
+    "975bf99635e96a7f"
+   ],
+   "sk": [
+    156835016,
+    252888178,
+    259900174,
+    316100332,
+    456129346,
+    614053304,
+    635178217,
+    647010445,
+    647604183,
+    991459253,
+    1293165757,
+    1377475301,
+    1578904222,
+    1773224052,
+    2217826696,
+    2228525244,
+    2324643931,
+    2478777440,
+    2556991461,
+    2959981220,
+    2991396679,
+    3199063012,
+    3232769794,
+    3583695656,
+    3953220744,
+    3969776987,
+    4068247353,
+    4152952442,
+    4173768717
+   ],
+   "br": [
+    "golden_retriever"
+   ],
+   "label": "גולדן רטריבר, מעורב"
   }
  ],
  "tg_offset": 36343115,
  "chat_id": 255598058,
  "health": {
   "Yad2 (מכירה)": {
-   "fails": 25,
+   "fails": 26,
    "warned": true
   },
   "Yad2 (למסירה)": {
-   "fails": 25,
+   "fails": 26,
    "warned": true
   },
   "Yad4 (אימוץ)": {
@@ -250,5 +308,5 @@
    "warned": false
   }
  },
- "last_run": 1796611980
+ "last_run": 1796645772
 }

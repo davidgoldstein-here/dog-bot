@@ -237,7 +237,32 @@
   "https://www.yad4.co.il|634fbf72abe4e91946f0c00c",
   "https://www.yad4.co.il|634fbe68abe4e91946f06042",
   "https://www.yad4.co.il|634fbe71abe4e91946f0642e",
-  "https://www.agora.co.il|3243787"
+  "https://www.agora.co.il|3243787",
+  "https://www.yad4.co.il|6914ac1ccde551c53ba5e7cb",
+  "https://www.yad4.co.il|6b197ed26f54c11f7b7a8159",
+  "https://www.yad4.co.il|69108f3f0f8e83305e3157da",
+  "https://www.yad4.co.il|69eaf5cf3930e66bea67506a",
+  "https://www.yad4.co.il|69108b680f8e83305e31351f",
+  "https://www.yad4.co.il|6910b7280f8e83305e332bcb",
+  "https://www.yad4.co.il|6a70c9c737f83a8b096f7102",
+  "https://www.yad4.co.il|6addcabf37f83a8b0913e706",
+  "https://www.yad4.co.il|672a297b58fab5254c0701b2",
+  "https://www.yad4.co.il|634fbf30abe4e91946f0a4f2",
+  "https://www.yad4.co.il|634fc05dabe4e91946f1074c",
+  "https://www.yad4.co.il|6a70cd8837f83a8b096fc18e",
+  "https://www.yad4.co.il|69ede1043930e66bea84b0a7",
+  "https://www.yad4.co.il|69ff03923930e66bea22c1d3",
+  "https://www.yad4.co.il|6a70c5ee37f83a8b096f3a2b",
+  "https://www.yad4.co.il|69f8874b3930e66beae7d672",
+  "https://www.yad4.co.il|6910bb5e0f8e83305e33606b",
+  "https://www.yad4.co.il|69eddcb83930e66bea848f27",
+  "https://www.yad4.co.il|693e744ccde551c53b0d16d7",
+  "https://www.yad4.co.il|69f8789a3930e66beae72921",
+  "https://www.yad4.co.il|68a1bedebb480bbe3a9bee66",
+  "https://www.yad4.co.il|6963a71b9473ec74a8537c3b",
+  "https://www.yad4.co.il|68f9fa2c0f8e83305e419c4c",
+  "https://www.yad4.co.il|6607d5aed2f41a13e14d9a1f",
+  "https://www.agora.co.il|3244125"
  ],
  "history": [
   {
@@ -327,11 +352,11 @@
  "chat_id": 255598058,
  "health": {
   "Yad2 (מכירה)": {
-   "fails": 30,
+   "fails": 31,
    "warned": true
   },
   "Yad2 (למסירה)": {
-   "fails": 30,
+   "fails": 31,
    "warned": true
   },
   "Yad4 (אימוץ)": {
@@ -345,5 +370,5 @@
    "warned": false
   }
  },
- "last_run": 1796815257
+ "last_run": 1796866638
 }

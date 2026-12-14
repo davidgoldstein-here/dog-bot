@@ -305,7 +305,10 @@
   "https://www.yad4.co.il|6b1da08f6f54c11f7ba7c165",
   "https://www.yad4.co.il|6b1d9c636f54c11f7ba78f2e",
   "https://www.agora.co.il|3244242",
-  "https://www.yad4.co.il|6afc6c0d6f54c11f7b1221f8"
+  "https://www.yad4.co.il|6afc6c0d6f54c11f7b1221f8",
+  "https://www.yad4.co.il|6b1fac566f54c11f7bbcdba9",
+  "https://www.yad4.co.il|6b1f8bbd6f54c11f7bbb724c",
+  "https://www.yad4.co.il|6b1f885f6f54c11f7bbb553b"
  ],
  "history": [
   {
@@ -395,11 +398,11 @@
  "chat_id": 255598058,
  "health": {
   "Yad2 (מכירה)": {
-   "fails": 37,
+   "fails": 38,
    "warned": true
   },
   "Yad2 (למסירה)": {
-   "fails": 37,
+   "fails": 38,
    "warned": true
   },
   "Yad4 (אימוץ)": {
@@ -413,5 +416,5 @@
    "warned": false
   }
  },
- "last_run": 1797194137
+ "last_run": 1797239384
 }

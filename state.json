@@ -319,7 +319,31 @@
   "https://www.yad4.co.il|677c1c45a564b41c3cfe5209",
   "https://www.yad4.co.il|67816538a564b41c3c27f3ce",
   "https://www.yad4.co.il|6799c31fa564b41c3ce9b336",
-  "https://www.yad4.co.il|679af6efa564b41c3cf346ad"
+  "https://www.yad4.co.il|679af6efa564b41c3cf346ad",
+  "https://www.yad4.co.il|6895c46ae7ac27e7f600ac15",
+  "https://www.yad4.co.il|66b8f41936b3d99ef14efe7e",
+  "https://www.yad4.co.il|66c207a936b3d99ef198d26c",
+  "https://www.yad4.co.il|6890c262e7ac27e7f6d2b836",
+  "https://www.yad4.co.il|6a1c3a5be6aa9013bc28cfe9",
+  "https://www.yad4.co.il|6a6df30637f83a8b0950a3fa",
+  "https://www.yad4.co.il|69397115cde551c53be36979",
+  "https://www.yad4.co.il|66b92f0f36b3d99ef1515da3",
+  "https://www.yad4.co.il|66c20d9a36b3d99ef1990bc4",
+  "https://www.yad4.co.il|66ba457436b3d99ef15a2cfb",
+  "https://www.yad4.co.il|66b78b9236b3d99ef14282db",
+  "https://www.yad4.co.il|66b7b35e36b3d99ef143e42a",
+  "https://www.yad4.co.il|66ba110936b3d99ef157ecd4",
+  "https://www.yad4.co.il|6774fc17a564b41c3cbc99f4",
+  "https://www.yad4.co.il|66ba4c6636b3d99ef15a9337",
+  "https://www.yad4.co.il|66b7cf9936b3d99ef145368a",
+  "https://www.yad4.co.il|66b8903536b3d99ef14aeb57",
+  "https://www.yad4.co.il|66b679ac36b3d99ef13a37af",
+  "https://www.yad4.co.il|66b937f836b3d99ef151a730",
+  "https://www.yad4.co.il|67500afea564b41c3c759806",
+  "https://www.yad4.co.il|69ce4ba02ba232cf84591f10",
+  "https://www.yad4.co.il|6b2174e26f54c11f7bd26a00",
+  "https://www.yad4.co.il|6a79869f37f83a8b09c6de77",
+  "https://www.yad4.co.il|6a2fe148073cd4392a5d8b37"
  ],
  "history": [
   {
@@ -403,17 +427,89 @@
     "golden_retriever"
    ],
    "label": "גולדן רטריבר, מעורב"
+  },
+  {
+   "t": 1797388706,
+   "ph": [],
+   "img": [
+    "5fe0f671e8dc4a55"
+   ],
+   "sk": [
+    90795379,
+    544496967,
+    1093317475,
+    1118606326,
+    1119066282,
+    1245257538,
+    1517627858,
+    1599233702,
+    1633403098,
+    1928541360,
+    2299056360,
+    2494728429,
+    3077132431,
+    3125674809,
+    3247766455,
+    3451509227,
+    3484148811,
+    3614418175,
+    3670679965,
+    3842337388,
+    4126345514,
+    4161628103
+   ],
+   "br": [
+    "australian_shepherd"
+   ],
+   "label": "רועה אוסטרלי, מעורב"
+  },
+  {
+   "t": 1797388706,
+   "ph": [],
+   "img": [
+    "54927be0d169ebc9"
+   ],
+   "sk": [
+    44626407,
+    260813515,
+    882618581,
+    1136407240,
+    1284440124,
+    1308772627,
+    1346564553,
+    1688338982,
+    1704284572,
+    1709937999,
+    1811968593,
+    1847582750,
+    1907752401,
+    2044422044,
+    2114917309,
+    2200006208,
+    2292691629,
+    2561967323,
+    2755903416,
+    2775849339,
+    2942250027,
+    3088908260,
+    4137538195,
+    4253649492
+   ],
+   "br": [
+    "australian_shepherd"
+   ],
+   "label": "מעורב, רועה אוסטרלי"
   }
  ],
  "tg_offset": 36343115,
  "chat_id": 255598058,
  "health": {
   "Yad2 (מכירה)": {
-   "fails": 39,
+   "fails": 40,
    "warned": true
   },
   "Yad2 (למסירה)": {
-   "fails": 39,
+   "fails": 40,
    "warned": true
   },
   "Yad4 (אימוץ)": {
@@ -427,5 +523,5 @@
    "warned": false
   }
  },
- "last_run": 1797316376
+ "last_run": 1797388713
 }

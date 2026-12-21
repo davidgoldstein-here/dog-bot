@@ -410,7 +410,9 @@
   "https://www.agora.co.il|3247495",
   "https://www.agora.co.il|3247491",
   "https://www.agora.co.il|3247492",
-  "https://www.agora.co.il|3247498"
+  "https://www.agora.co.il|3247498",
+  "https://www.yad4.co.il|6b1f500e6f54c11f7bb97412",
+  "https://www.yad4.co.il|6b1f4bf36f54c11f7bb94d9c"
  ],
  "history": [
   {
@@ -572,11 +574,11 @@
  "chat_id": 255598058,
  "health": {
   "Yad2 (מכירה)": {
-   "fails": 65,
+   "fails": 66,
    "warned": true
   },
   "Yad2 (למסירה)": {
-   "fails": 65,
+   "fails": 66,
    "warned": true
   },
   "Yad4 (אימוץ)": {
@@ -590,5 +592,5 @@
    "warned": false
   }
  },
- "last_run": 1797834801
+ "last_run": 1797869473
 }

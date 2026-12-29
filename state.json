@@ -439,7 +439,14 @@
   "https://www.yad4.co.il|67c9d1338d7a38b79bb32b72",
   "https://www.yad4.co.il|658c2391bc21e585b5f4f288",
   "https://www.yad4.co.il|6a392d62073cd4392aaaec04",
-  "https://www.agora.co.il|3249684"
+  "https://www.agora.co.il|3249684",
+  "https://www.yad4.co.il|6b336e0c6f54c11f7bb2fadb",
+  "https://www.yad4.co.il|6b336ce06f54c11f7bb2eb9d",
+  "https://www.yad4.co.il|6b336bf36f54c11f7bb2e1af",
+  "https://www.yad4.co.il|6b3369836f54c11f7bb2c565",
+  "https://www.yad4.co.il|6b33687e6f54c11f7bb2b7e7",
+  "https://www.yad4.co.il|6b3367166f54c11f7bb2a81b",
+  "https://www.yad4.co.il|6b2e1d216f54c11f7b6c89d0"
  ],
  "history": [
   {
@@ -601,11 +608,11 @@
  "chat_id": 255598058,
  "health": {
   "Yad2 (מכירה)": {
-   "fails": 97,
+   "fails": 98,
    "warned": true
   },
   "Yad2 (למסירה)": {
-   "fails": 97,
+   "fails": 98,
    "warned": true
   },
   "Yad4 (אימוץ)": {
@@ -619,5 +626,5 @@
    "warned": false
   }
  },
- "last_run": 1798508892
+ "last_run": 1798534409
 }
